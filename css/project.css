@@ -1,0 +1,75 @@
+.project-content {
+    width: 100%;
+    height: auto;
+    background: url("../img/common/common-bg.png") no-repeat;
+    background-size: 100%;
+    background-position: center 70px;
+    background-attachment: fixed;
+    padding-top: 150px;
+}
+.project-content h1 {
+    margin-bottom: 40px;
+    color: #19a6de;
+    text-align: center;
+}
+.project-content .container {
+    display: block;
+    width: 80%;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 5px 10px 0 #b6b6b6;
+}
+/* 見出し画像 */
+.project-content .container .heading {
+    display: block;
+    width: 630px;
+    margin: 0 auto 30px;
+}
+.project-content .container .heading-sp {
+    display: none;
+    margin: 0 auto 30px;
+    width: 630px;
+}
+/* 文章 */
+.project-content .container p {
+    line-height: 1.9em;
+}
+/* 元気玉をやる目的 */
+.project-content .container h2 {
+    text-align: center;
+    margin: 16px 0;
+}
+.project-content .container h2::before {
+    content: "★";
+    color: #3bb850;
+}
+/* 箇条書き */
+.project-content .container ul {
+    list-style-type: none;
+    margin: 20px 0;
+    padding: 20px;
+    border: 2px solid #b4d1bf;
+    border-radius: 10px;
+    list-style-position: inside;
+}
+.project-content .container li {
+    line-height: 1.9em;
+}
+.project-content .container li::marker {
+    content: "★";
+    color: #3bb850;
+    font-size: 1.2em;
+}
+@media screen and (max-width: 768px) {
+    .project-content .container {
+        width: 90%;
+    }
+    .project-content .container .heading {
+        display: none;
+    }
+    .project-content .container .heading-sp {
+        display: block;
+    }
+}

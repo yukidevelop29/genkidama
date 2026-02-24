@@ -1,0 +1,548 @@
+#index .content {
+    margin-top: 70px;
+}
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+}
+h2::before {
+    content: "★";
+}
+/*///////////////////////////////////////////////
+/ sec01↓
+///////////////////////////////////////////////*/
+#sec01 .bg {
+    width: 100%;
+    height: auto;
+}
+#sec01 .bg-sp {
+    display: none;
+    width: 100%;
+    height: auto;
+}
+/*///////////////////////////////////////////////
+/ sec01↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ sec02↓
+///////////////////////////////////////////////*/
+#sec02 {
+    position: relative;
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    max-height: 500px;
+    text-align: center;
+}
+#sec02 .bg {
+    background: url("../img/index/sec02-bg.png") no-repeat center / 100% 100%;
+    width: 100%;
+    height: 500px;
+}
+#sec02 .textbox {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    max-width: 1152px;
+    height: 450px;
+    /* フレーム */
+    background: url("../img/index/sec02-frame.png") no-repeat center / 100% 100%;
+}
+#sec02 .textbox .heading {
+    width: 600px;
+    margin-top: 70px;
+}
+#sec02 .textbox .heading-sp {
+    display: none;
+    margin: 0 auto;
+    width: 350px;
+    margin-top: 20px;
+}
+#sec02 .textbox p {
+    display: block;
+    margin: 20px auto 0;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#sec02 .textbox .project-btn,
+#sec02 .textbox .nursing-btn {
+    display: inline-block;
+    color: white;
+    line-height: 50px;
+    width: 200px;
+    height: 50px;
+    margin: 30px auto 30px;
+    border-radius: 50px;
+}
+#sec02 .textbox .project-btn {
+    background-color: #39b54a;
+    margin-right: 100px;
+}
+#sec02 .textbox .nursing-btn {
+    background-color: #ffb519;
+}
+/*///////////////////////////////////////////////
+/ sec02↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ sec03↓
+///////////////////////////////////////////////*/
+#sec03 {
+    position: relative;
+    display: block;
+    margin: 0 auto;
+    padding-bottom: 60px;
+    text-align: center;
+}
+#sec03 .bg {
+    background: url("../img/index/sec03-bg.png") no-repeat center / 100% 100%;
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+}
+#sec03 .boy-girl {
+    position: absolute;
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+#sec03 .textbox {
+    position: absolute;
+    top: -70px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+#sec03 .textbox h2 {
+    margin: 80px 0 30px;
+}
+#sec03 .textbox h2::before {
+    color: #e95e92;
+}
+#sec03 .textbox .release-total {
+    display: block;
+    width: 200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    border: 2px solid #e95e92;
+    border-radius: 10px;
+    font-size: 48px;
+    font-weight: bold;
+}
+#sec03 .textbox .point-in-time {
+    margin-top: 5px;
+}
+#sec03 .textbox .all-app-btn {
+    display: block;
+    color: white;
+    line-height: 50px;
+    width: 200px;
+    height: 50px;
+    margin: 50px auto 30px;
+    border-radius: 50px;
+    background-color: #19a5dd;
+}
+/*///////////////////////////////////////////////
+/ sec03↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ sec04↓
+///////////////////////////////////////////////*/
+#sec04 {
+    display: block;
+    margin: 0 auto;
+    padding-bottom: 60px;
+    background-image: url("../img/index/sec04-bg.png");
+    background-color: #fff3f3;
+}
+#sec04::before {
+    display: block;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    top: -12px;
+    content: url("../img/index/sec04_bg_before.png");
+}
+#sec04 h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+#sec04 h2::before {
+    color: #f36f58;
+}
+.gamelist {
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    max-width: 1152px;
+    margin: 0 auto;
+    column-gap: 10px;
+}
+.game {
+    margin-bottom: 20px;
+}
+.game .gametitle {
+    display: inline-block;
+    width: 90%;
+    border-bottom: 3px dashed black;
+}
+.game .icon {
+    max-width: 100%;
+    height: auto;
+}
+.game .introduction {
+    margin: 10px 0;
+}
+.game .dl-btn {
+    display: flex;
+    justify-content: space-around;
+}
+.game .ios-btn,
+.game .android-btn {
+    color: white;
+    border-radius: 20px;
+    display: inline-block;
+    margin-right: 5px;
+    width: 100px;
+    text-align: center;
+}
+.game .ios-btn {
+    background-color: #1ba6e2;
+}
+.game .android-btn {
+    background-color:#44b054;
+}
+/*///////////////////////////////////////////////
+/ sec04↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ sec05↓
+///////////////////////////////////////////////*/
+#sec05 {
+    display: block;
+    margin: 0 auto;
+    padding-bottom: 60px;
+    background-color: #f7f7f7;
+}
+#sec05::before {
+    display: block;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    top: -12px;
+    content: url("../img/index/sec05_bg_before.png");
+}
+#sec05 h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+#sec05 h2::before {
+    color: #ebdb24;
+}
+#sec05 .search-container {
+    display: block;
+    margin: 0 auto;
+    width: 80%;
+    max-width: 1152px;
+    box-shadow: 0px 5px 10px 0 #b6b6b6;
+    padding: 30px 30px;
+    border-radius: 10px;
+}
+#sec05 .search-container .keyword-search {
+    float: left;
+    margin-right: 15px;
+}
+#sec05 .search-container .search-form {
+    display: flex;
+    align-items: center;
+    min-width: 300px;
+}
+#sec05 .search-form input {
+    width: 600px;
+    height: 48px;
+    padding: 1px 5px 1px 8px;
+    border: 1px solid #999;
+    box-sizing: border-box;
+    color: black;
+    outline: none;
+}
+#sec05 .search-form button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80px;
+    height: 48px;
+    border: none;
+    background-color: #19a5dd;
+    color: #fff;
+    cursor: pointer;
+}
+#sec05 .search-container .keyword {
+    display: flex;
+    flex-wrap: wrap;
+    list-style-type: none;
+    column-gap: 20px;
+    margin-top: 20px;
+    align-items: center;
+}
+#sec05 .search-container .keyword img {
+    width: 300px;
+    height: auto;
+}
+#sec05 .search-container .keyword a {
+    color: black;
+}
+#sec05 .category {
+    display: flex;
+    list-style-type: none;
+    column-gap: 10px;
+    width: 80%;
+    max-width: 1152px;
+    margin: 20px auto 60px;
+    justify-content: center;
+}
+#sec05 .gamelist {
+    width: 80%;
+    max-width: 1152px;
+}
+/*///////////////////////////////////////////////
+/ sec05↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ sec06↓
+///////////////////////////////////////////////*/
+#sec06 {
+    display: block;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #eeffee;
+}
+#sec06::before {
+    display: block;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    top: -12px;
+    content: url("../img/index/sec06_bg_before.png");
+}
+#sec06::after {
+    display: block;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    top: 20px;
+    content: url("../img/index/sec06_bg_after.png");
+}
+#sec06 h2 {
+    margin-bottom: 30px;
+}
+#sec06 h2::before {
+    color: #41b054;
+}
+/*///////////////////////////////////////////////
+/ sec06↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ sec07↓
+///////////////////////////////////////////////*/
+#sec07::before {
+    padding-bottom: 60px;
+}
+#sec07 img {
+    display: block;
+    margin: 30px auto 20px;
+    padding: 0 10px;
+}
+#sec07 .store-btn {
+    display: flex;
+    justify-content: center;
+}
+#sec07 .appstore-btn {
+    display: inline-block;
+    background: url("../img/common/appstore-btn.png") no-repeat center / 100% 100%;
+    width: 200px;
+    height: 50px;
+    background-size: contain;
+}
+#sec07 .googleplay-btn {
+    display: inline-block;
+    background: url("../img/common/googleplay-btn.png") no-repeat center / 100% 100%;
+    width: 200px;
+    height: 50px;
+    background-size: contain;
+}
+/*///////////////////////////////////////////////
+/ sec07↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ sec08↓
+///////////////////////////////////////////////*/
+#sec08 {
+    margin-top: 100px;
+    width: 100%;
+    background-color: #ecffff;
+}
+#sec08::before {
+    display: block;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    top: -12px;
+    content: url("../img/index/sec08_bg_before.png");
+}
+#sec08::after {
+    display: block;
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    top: 20px;
+    content: url("../img/index/sec08_bg_after.png");
+}
+#sec08 h2 {
+    margin-bottom: 30px;
+    text-align: center;
+}
+#sec08 h2::before {
+    color: #2c99c0;
+}
+#sec08 .news-container {
+    display: block;
+    margin: 0 auto;
+    width: 80%;
+    background-color: white;
+    box-shadow: 0px 5px 10px 0 #b6b6b6;
+    padding: 50px 30px;
+    border-radius: 10px;
+}
+#sec08 .news-container table {
+    border-collapse: collapse;
+    width: 100%;
+}
+#sec08 .news-container table tr {
+    margin-bottom: 1.5em;
+    display: block;
+}
+#sec08 .news-container table td {
+    padding: 0.5em;
+}
+#sec08 .news-container table td:first-child {
+    padding-right: 3em;
+}
+#sec08 .news-btn {
+    display: block;
+    color: white;
+    line-height: 50px;
+    width: 250px;
+    height: 50px;
+    margin: 20px auto 0;
+    border-radius: 50px;
+    background-color: #19a5dd;
+    text-align: center;
+}
+/*///////////////////////////////////////////////
+/ sec08↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ メディアクエリ↓
+///////////////////////////////////////////////*/
+@media screen and (max-width: 768px) {
+    #sec01 .bg {
+        display: none;
+    }
+    #sec01 .bg-sp {
+        display: block;
+    }
+    #sec02 {
+        max-height: 700px;
+    }
+    #sec02 .bg {
+        background: url("../img/index/sec02-bg-sp.png") no-repeat center / 100% 100%;
+        height: 700px;
+    }
+    #sec02 .textbox {
+        background: url("../img/index/sec02-frame-sp.png") no-repeat center / 100% 100%;
+        margin-top: 50px;
+        height: 550px;
+    }
+    #sec02 .textbox .heading {
+        display: none;
+    }
+    #sec02 .textbox .heading-sp {
+        display: block;
+    }
+    #sec02 .textbox .project-btn,
+    #sec02 .textbox .nursing-btn {
+        display: block;
+    }
+    #sec02 .textbox .project-btn {
+        margin: 20px auto;
+    }
+    .gamelist {
+        width: 90%;
+    }
+    .game {
+        width: 100%;
+        clear: left;
+    }
+    .game .gametitle {
+        width: 62%;
+    }
+    .game .icon {
+        float: left;
+        width: 35%;
+        margin-right: 10px;
+    }
+    .game .introduction {
+        margin-left: calc(30% + 10px);
+    }
+    #sec05 .search-container .keyword-search,
+    #sec05 .search-container .keyword .attention-keyword {
+        width: 150px;
+    }
+    #sec05 .search-container .keyword-search {
+        margin-bottom: 5px;
+    }
+    #sec05 .category {
+        flex-wrap: wrap;
+    }
+    #sec05 .category img {
+        width: 24.5vw;
+    }
+    #sec08 .news-container {
+        width: 90%;
+    }
+}
+@media screen and (min-width:1300px) {
+    .game {
+        width: 19%;
+    }
+}
+@media screen and (min-width:952px) and (max-width:1299px) {
+    .game {
+        width: 24%;
+    }
+}
+@media screen and (min-width:865px) and (max-width:951px) {
+    .game {
+        width: 32%;
+    }
+}
+@media screen and (min-width:769px) and (max-width:864px) {
+    .game {
+        width: 49%;
+    }
+}
+/*///////////////////////////////////////////////
+/ メディアクエリ↑
+///////////////////////////////////////////////*/

@@ -1,0 +1,176 @@
+.contact-content {
+    width: 100%;
+    height: auto;
+    background: url("../img/common/common-bg.png") no-repeat;
+    background-size: 100%;
+    background-position: center 70px;
+    background-attachment: fixed;
+    padding-top: 150px;
+}
+.contact-content h1 {
+    margin-bottom: 40px;
+    color: #19a6de;
+    text-align: center;
+}
+.contact-content .container {
+    display: block;
+    width: 80%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 5px 10px 0 #b6b6b6;
+}
+/*///////////////////////////////////////////////
+/ フォーム↓
+///////////////////////////////////////////////*/
+.contact-content .container table {
+    width: 100%;
+    border-collapse: collapse;
+    border: none;
+    margin-bottom: 50px;
+}
+.contact-content .container table tr.name td:first-child,
+.contact-content .container table tr.email td:first-child,
+.contact-content .container table tr.tel td:first-child {
+    position: relative;
+    padding-left: 28px;
+}
+.contact-content .container table tr.name td:first-child:before,
+.contact-content .container table tr.email td:first-child:before,
+.contact-content .container table tr.tel td:first-child:before {
+    position: absolute;
+    left:9px;
+    top: 26px;
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    margin-right: 3px;
+    content: "";
+    background-size: contain;
+}
+.contact-content .container table tr.name td:first-child:before {
+    background-image: url("../img/common/person-icon.png");
+}
+.contact-content .container table tr.email td:first-child:before {
+    background-image: url("../img/common/email-icon.png");
+}
+.contact-content .container table tr.tel td:first-child:before {
+    background-image: url("../img/common/tel-icon.png");
+}
+.contact-content .container table td {
+    padding: 20px 10px;
+}
+.contact-content .container table td:first-child {
+    width: 30%;
+}
+.contact-content .container table input,
+.contact-content .container table textarea {
+    background-color: white;
+    border: 1px solid #19a6de;
+    border-radius: 5px;
+    width: 100%;
+    padding: 0 3px;
+}
+.contact-content .container table tr:nth-child(even) {
+    background-color: #c4f5fa;
+}
+/*///////////////////////////////////////////////
+/ フォーム↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ プライバシーポリシー↓
+///////////////////////////////////////////////*/
+.contact-content .container .privacypolicy {
+    margin-bottom: 7px;
+    border: 1px solid #d0d0d0;
+    border-radius: 5px;
+}
+.contact-content .container .privacypolicy summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    cursor: pointer;
+    background-color: white;
+    padding: 15px 10px;
+}
+.contact-content .container .privacypolicy[open] summary {
+    background-color: #c4f5fa;
+}
+.contact-content .container .privacypolicy summary::-webkit-details-marker {
+    display: none;
+}
+.contact-content .container .privacypolicy summary::after {
+    transform: translateY(-25%) rotate(45deg);
+    width: 10px;
+    height: 10px;
+    border-bottom: 3px solid #0c63e4;
+    border-right: 3px solid #0c63e4;
+    content: '';
+    transition: transform .3s;
+}
+.contact-content .container .privacypolicy[open] summary::after {
+    transform: rotate(225deg);
+}
+.contact-content .container .privacypolicy p {
+    transform: translateY(-10px);
+    opacity: 0;
+    margin: 0;
+    transition: transform .5s, opacity .5s;
+}
+.contact-content .container .privacypolicy p,
+.contact-content .container .privacypolicy h2 {
+    padding: 0 20px;
+    line-height: 1.9em;
+}
+.contact-content .container .privacypolicy[open] p {
+    transform: none;
+    opacity: 1;
+}
+.contact-content .container .privacypolicy ul {
+    list-style-position: inside;
+    padding-left: 60px;
+    line-height: 1.9em;
+}
+/*///////////////////////////////////////////////
+/ プライバシーポリシー↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ 送信ボタン↓
+///////////////////////////////////////////////*/
+.contact-content .container .send-btn {
+    position: relative;
+    display: block;
+    width: 130px;
+    margin: 20px auto 0;
+    padding: 5px 0 5px 20px;
+    text-align: center;
+    background-color: #19a6de;
+    border-radius: 5px;
+}
+.contact-content .container .send-btn::before {
+    position: absolute;
+    background-image: url("../img/common/upload-icon.png");
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    top: 9px;
+    left: 20px;
+    content: "";
+    background-size: contain;
+}
+.contact-content .container .send-btn input {
+    color: white;
+}
+/*///////////////////////////////////////////////
+/ 送信ボタン↑
+///////////////////////////////////////////////*/
+@media screen and (max-width: 768px) {
+    .contact-content .container {
+        width: 90%;
+    }
+}

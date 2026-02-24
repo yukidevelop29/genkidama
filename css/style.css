@@ -1,0 +1,266 @@
+@charset "UTF-8";
+
+/*///////////////////////////////////////////////
+/ 共通部分↓
+///////////////////////////////////////////////*/
+html {
+    font-size: 100%;
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Murecho', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0;
+}
+a {
+    text-decoration: none;
+}
+img {
+    max-width: 100%;
+}
+address {
+    font-style: normal;
+}
+.btn {
+    cursor: pointer;
+}
+.btn:hover {
+    opacity: 0.8;
+}
+/*///////////////////////////////////////////////
+/ 共通部分↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ HEADER↓
+///////////////////////////////////////////////*/
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    height: 70px;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 5px 10px 0px #b6b6b6;
+    z-index: 100;
+}
+/* ロゴ */
+.page-header .logo {
+    width: 350px;
+    height: auto;
+    margin: 5px 0 0 50px;
+}
+/* nav */
+.page-header nav {
+    margin-right: 160px;
+}
+.page-header nav .nav-list {
+    display: flex;
+    list-style-type: none;
+    column-gap: 30px;
+}
+.page-header nav .nav-list a {
+    color: #333;
+}
+.page-header nav .nav-list a.news::before {
+    display: inline-block;
+    content: "";
+    background: url("../img/header/news-icon.png");
+    background-size: contain;
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.page-header nav .nav-list a.project::before {
+    display: inline-block;
+    content: "";
+    background: url("../img/header/project-icon.png");
+    background-size: contain;
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.page-header nav .nav-list a.nursing::before {
+    display: inline-block;
+    content: "";
+    background: url("../img/header/nursing-icon.png");
+    background-size: contain;
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.page-header nav .nav-list a.company::before {
+    display: inline-block;
+    content: "";
+    background: url("../img/header/company-icon.png");
+    background-size: contain;
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+.page-header nav .nav-list a.contact::before {
+    display: inline-block;
+    content: "";
+    background: url("../img/header/contact-icon.png");
+    background-size: contain;
+    width: 30px;
+    height: 30px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+/* ハンバーガーメニュー */
+.page-header .hamburger {
+    display: none;
+    width: 40px;
+    height: 40px;
+    position: relative;
+    cursor: pointer;
+    border: 2px solid #19a5dd;
+    border-radius: 5px;
+    padding: 5px;
+    background-color: #19a5dd;
+    right: 10px;
+}
+.page-header .hamburger span,
+.page-header .hamburger::before,
+.page-header .hamburger::after {
+    display: block;
+    width: 71%;
+    height: 2px;
+    background-color: white;
+    position: absolute;
+    transition: all 0.3s ease-in-out;
+}
+.page-header .hamburger::before {
+    content: "";
+    top: 20%;
+}
+.page-header .hamburger span {
+    top: 50%;
+    transform: translateY(-50%);
+}
+.page-header .hamburger::after {
+    content: "";
+    bottom:20%;
+}
+.page-header .hamburger.active span {
+    opacity: 0;
+}
+/*///////////////////////////////////////////////
+/ HEADER↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ 先頭に戻るボタン↓
+///////////////////////////////////////////////*/
+.to-top-btn {
+    position: fixed;
+    width: 80px;
+    bottom: 20px;
+    right: 20px;
+    transition: opacity 0.3s ease;
+}
+/*///////////////////////////////////////////////
+/ 先頭に戻るボタン↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ FOOTER↓
+///////////////////////////////////////////////*/
+/* ロゴ */
+footer .logo {
+    display: block;
+    width: 550px;
+    height: auto;
+    margin: 60px auto 30px;
+    padding: 0 10px;
+}
+/* お問い合わせボタン */
+footer .contact-btn {
+    display: block;
+    color: white;
+    text-align: center;
+    line-height: 47px;
+    width: 200px;
+    height: 50px;
+    margin: 0 auto 30px;
+    background-color: #f15a24;
+    border-radius: 50px;
+    padding-left: 2em;
+    background-image: url("../img/common/mail-icon.png");
+    background-size: 1em;
+    background-position: 44px center;
+}
+/* 住所 */
+footer address {
+    text-align: center;
+    margin-bottom: 90px;
+}
+/* コピーライト */
+footer .copyright {
+    color: white;
+    text-align: center;
+    padding-top: 40px;
+    padding-bottom: 30px;
+    background-image: url("../img/footer/copyright-bg.png");
+}
+/*///////////////////////////////////////////////
+/ FOOTER↑
+///////////////////////////////////////////////*/
+
+/*///////////////////////////////////////////////
+/ メディアクエリ↓
+///////////////////////////////////////////////*/
+@media screen and (max-width: 1500px) {
+    .page-header nav {
+        margin-right: 0;
+    }
+}
+@media screen and (max-width: 1230px) {
+    .page-header .logo {
+        margin-left: 0;
+    }
+    .page-header nav .nav-list {
+        display: none;
+    }
+    .page-header .hamburger {
+        display: block;
+    }
+}
+
+/* ハンバーガーメニューが✕に変化 */
+.page-header .hamburger.active span {
+    opacity: 0;
+}
+.page-header .hamburger.active::before {
+    top: 50%;
+    transform: translateY(-50%) rotate(45deg);
+}
+.page-header .hamburger.active::after {
+    bottom: 50%;
+    transform: translateY(50%) rotate(-45deg);
+}
+.page-header nav .nav-list.active {
+    display: block;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+.page-header nav .nav-list li {
+    margin: 10px 0;
+}
+/*///////////////////////////////////////////////
+/ メディアクエリ↑
+///////////////////////////////////////////////*/
